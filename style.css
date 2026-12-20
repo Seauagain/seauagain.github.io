@@ -1,0 +1,202 @@
+/* Layout follows kxz18.github.io; typography follows julietljy.github.io. */
+:root {
+  --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Palatino,
+    Georgia, serif;
+  --sans: "Avenir Next", "Avenir", "Segoe UI", "Helvetica Neue", Helvetica,
+    Arial, sans-serif;
+  --text: #221813;
+  --muted: #4a3d35;
+  --link: #003399;
+  --journal: #57038d;
+  --nav: #a9a9a9;
+  --sidebar-w: 270px;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: var(--sans);
+  font-size: 16px;
+  /* Avenir Next 400 is a thin cut; 500 (Medium) reads as a true regular. */
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+/* Keep bold close to the body weight: Demi Bold instead of Bold. */
+b, strong { font-weight: 600; color: var(--text); }
+
+h1, h2, h3 {
+  font-family: var(--serif);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.25;
+  color: var(--text);
+}
+h2 { font-size: 28px; margin: 2.2em 0 0.6em; }
+h2:first-of-type { margin-top: 1.4em; }
+
+a { color: var(--link); text-decoration: none; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; }
+p { color: var(--muted); }
+.nowrap { white-space: nowrap; }
+em { font-style: normal; color: var(--text); font-weight: 600; }
+i { font-weight: 500; }
+
+/* ----- top navigation ----- */
+.topnav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 6;
+  background: rgba(255, 255, 255, 0.94);
+  backdrop-filter: blur(6px);
+  padding: 0 0 0 calc(50px + 40px + var(--sidebar-w) + 50px + 10px - 16px);
+  display: flex; flex-wrap: wrap;
+}
+.topnav a {
+  color: var(--nav);
+  padding: 14px 16px;
+  font-size: 17px;
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+}
+.topnav a:hover { text-decoration: none; border-bottom-color: #dcdcdc; }
+.topnav a.brand {
+  position: absolute; left: 70px;
+  padding-left: 0; padding-right: 0;
+  color: var(--text); font-family: var(--serif); font-weight: 700; font-size: 20px;
+}
+.topnav a.brand:hover { border-bottom-color: transparent; }
+
+/* ----- fixed sidebar ----- */
+.sidenav {
+  position: fixed; top: 0; left: 0; z-index: 5;
+  width: calc(var(--sidebar-w) + 40px);
+  height: 100%;
+  overflow-y: auto;
+  padding: 20px;
+  margin: 40px 0 0 50px;
+  background: #fff;
+}
+.avatar img {
+  display: block;
+  width: 180px; height: 180px;
+  padding: 5px;
+  border: 1px solid #f2f3f3;
+  border-radius: 50%;
+  object-fit: cover;
+}
+.sidenav h1 { font-size: 32px; margin: 20px 0 2px; }
+.sidenav h1 .cn { font-family: "YY Name WenKai", "LXGW WenKai", "LXGW WenKai TC", "Kaiti SC", KaiTi, serif; display: block; margin-top: 4px; font-size: 24px; font-weight: 600; color: var(--muted); letter-spacing: 0; }
+.sidenav .affil { margin: 6px 0 14px; color: var(--text); white-space: nowrap; line-height: 1.5; }
+.author_urls { list-style: none; padding: 5px 0 0; margin: 0; }
+.author_urls li { margin-bottom: 0.45em; color: var(--muted); }
+.author_urls a { color: inherit; }
+.author_urls i { width: 1.3em; color: var(--text); }
+.author_urls .bio {
+  display: flex; flex-direction: column; gap: 2px;
+  margin: 0 0 1.2em; padding: 1px 0 1px 0.75em;
+  border-left: 2px solid #d9cfc6;
+  font-size: 15px; color: var(--muted);
+}
+
+/* ----- main content ----- */
+.main {
+  margin: 30px 40px 0 calc(50px + 40px + var(--sidebar-w) + 50px);
+  padding: 20px 10px 60px;
+  max-width: 980px;
+}
+.anchor { display: block; position: relative; top: -70px; visibility: hidden; }
+
+ul li { margin-bottom: 0.5em; }
+.news li em, .plain li em { margin-right: 0.5em; }
+
+/* ----- publications ----- */
+.pub { padding-left: 1.2em; }
+.pub > li { margin-top: 1.4em; color: var(--muted); }
+.pub .title { font-weight: 600; color: var(--link); }
+span.title { color: var(--text) !important; }
+.note { font-size: 13px; margin: -0.4em 0 0; }
+.intro a { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.award { color: #b3261e; font-weight: 600; }
+.interests { padding-left: 1.2em; color: var(--muted); }
+.interests li { margin-bottom: 0.35em; }
+
+.exp { list-style: none; padding: 0; }
+.exp > li { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 1.5em; }
+.exp .logo {
+  flex: 0 0 60px; width: 60px; height: 60px;
+  display: flex; align-items: center; justify-content: center;
+  padding: 8px;
+  background: #fff;
+  border: 1px solid #ebe7e3;
+  border-radius: 14px;
+  overflow: hidden;
+}
+.exp .logo img { max-width: 100%; max-height: 100%; }
+.exp .logo img.dark { filter: brightness(0); }
+/* AISI lockup: keep the "AISI" mark, hide the small caption below it. */
+.exp .logo img.crop-top { width: 44px; height: 16px; max-height: none; object-fit: cover; object-position: top; }
+.exp .body { flex: 1; min-width: 0; }
+.exp.edu > li { margin-bottom: 1.1em; align-items: center; }
+.exp.edu .logo { padding: 4px; }
+.exp .head, .edu .head { display: flex; justify-content: space-between; gap: 1em; flex-wrap: wrap; }
+.exp .date, .edu .date { color: var(--muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.exp .desc, .edu .desc { color: var(--muted); font-size: 15px; margin-top: 2px; }
+.pub .title.journal { color: var(--journal); }
+.pub b.me { color: var(--text); }
+.venue {
+  font-family: ui-monospace, "SF Mono", Menlo, monospace;
+  background: #03228d;
+  color: #fff;
+  padding: 0.1em 0.35em;
+  margin-right: 0.7em;
+  font-size: 0.82em;
+  vertical-align: 1px;
+}
+.venue.journal { background: #54038d; }
+.pub .authors { font-size: 15px; }
+.pub .links { font-size: 0.88em; }
+.pub details { display: inline; }
+.pub details[open] { display: block; }
+.pub details summary { display: inline; cursor: pointer; color: var(--link); list-style: none; }
+.pub details summary::-webkit-details-marker { display: none; }
+.pub pre {
+  background: #f7f5f2;
+  border-left: 3px solid #e2dbd3;
+  padding: 10px 14px;
+  font-size: 13px;
+  overflow-x: auto;
+  color: var(--text);
+}
+
+.visitor-map { margin-top: 3em; width: 300px; max-width: 100%; }
+.visitor-map:empty, .visitor-map:not(:has(script, img, iframe, a)) { display: none; }
+footer { margin-top: 4em; font-size: 13px; color: #9a8f88; }
+
+/* ----- narrow screens: sidebar stacks on top ----- */
+@media (max-width: 900px) {
+  .topnav { padding: 0 8px; justify-content: flex-start; flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; }
+  .topnav a { white-space: nowrap; }
+  .topnav a { padding: 12px 10px; font-size: 15px; }
+  .topnav a.brand { position: static; padding: 12px 10px; font-size: 16px; }
+  .sidenav {
+    position: static; width: auto; height: auto;
+    margin: 56px 20px 0; padding: 0;
+    text-align: center;
+  }
+  .avatar img { margin: 0 auto; width: 128px; height: 128px; }
+  .author_urls .bio { border: 0; padding: 0; align-items: center; }
+  .exp .logo { flex-basis: 48px; width: 48px; height: 48px; padding: 6px; border-radius: 12px; }
+  .author_urls { display: inline-block; text-align: left; }
+  .main { margin: 0 20px; padding: 0 0 40px; }
+}
+
+/* Self-hosted LXGW WenKai subset (only 弋钰枭 and parentheses) */
+@font-face {
+  font-family: "YY Name WenKai";
+  font-weight: 700;
+  font-display: swap;
+  src: url("fonts/wenkai-name.woff2") format("woff2");
+}

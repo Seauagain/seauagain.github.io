@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Yuxiao Yi</title>
+  <meta name="description" content="Yuxiao Yi — Ph.D. candidate in Applied Mathematics at Shanghai Jiao Tong University, working on LLMs and memory, generative models for medicine and scientific machine learning." />
+  <link rel="icon" href="images/favicon.png" type="image/png" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+<!-- ============ Top navigation ============ -->
+<nav class="topnav">
+  <a class="brand" href="#top">Homepage</a>
+  <a href="#about">About</a>
+  <a href="#news">News</a>
+  <a href="#publications">Publications</a>
+  <a href="#experience">Experience</a>
+  <a href="#honors">Honors</a>
+  <a href="#education">Education</a>
+</nav>
+
+<!-- ============ Sidebar ============ -->
+<aside class="sidenav" id="top">
+  <div class="avatar">
+    <img src="images/me.jpg" alt="Yuxiao Yi" />
+  </div>
+  <h1>Yuxiao Yi <span class="cn">(弋钰枭)</span></h1>
+  <p class="affil">Ph.D. Candidate<br />Shanghai Jiao Tong University</p>
+
+  <ul class="author_urls">
+    <li class="bio">
+      <span>LLMs &amp; Memory</span>
+      <span>Generative Models for Medicine</span>
+      <span>Scientific Machine Learning</span>
+    </li>
+    <li><i class="fa fa-fw fa-map-marker"></i><span>Shanghai, China</span></li>
+    <li><a href="mailto:yiyuxiao@sjtu.edu.cn"><i class="fa fa-fw fa-envelope"></i><span>Email</span></a></li>
+    <li><a href="https://github.com/Seauagain"><i class="fa fa-fw fa-github"></i><span>GitHub</span></a></li>
+    <li><a href="https://scholar.google.com/citations?user=zMXYY3gAAAAJ&amp;hl=en"><i class="fa fa-fw fa-graduation-cap"></i><span>Google Scholar</span></a></li>
+    <!-- TODO: add a public CV without phone number as files/cv.pdf, then uncomment
+    <li><a href="files/cv.pdf"><i class="fa fa-fw fa-file-text-o"></i><span>CV</span></a></li>
+    -->
+  </ul>
+</aside>
+
+<!-- ============ Main content ============ -->
+<main class="main">
+
+  <span id="about" class="anchor"></span>
+  <h2>About</h2>
+  <p class="intro">
+    I am a Ph.D. candidate in Applied Mathematics at <b>Shanghai Jiao Tong University</b>,
+    where I am fortunate to be advised by
+    <span class="nowrap">Prof. <a href="https://ins.sjtu.edu.cn/people/xuzhiqin/">Zhi-Qin John Xu</a></span> and
+    <span class="nowrap">Prof. <a href="https://shi.buaa.edu.cn/zhangtianhan/zh_CN/">Tianhan Zhang</a></span>.
+    I received my M.S. in Applied Mathematics and B.S. in Mathematics and
+    Applied Mathematics, both from SJTU.
+  </p>
+  <p class="intro">
+    My research spans large language models, generative models for medicine and scientific machine learning.
+    I am currently a Solutions Architect intern at <a href="https://www.nvidia.com/">NVIDIA</a>
+    under the mentorship of <a class="nowrap" href="https://hongguangli.github.io/">Harvey Li</a> (Sr. DevRel Manager).
+    There I am a core contributor to <a href="https://arxiv.org/abs/2610.26825">MemT-1.0</a>,
+    a family of memory-native LLMs scaling from <b>36B</b> to <b>554B</b> parameters. Before that, I worked on generative models for medical imaging
+    and on deep learning for multiscale dynamical systems.
+  </p>
+  <p class="intro">My research falls into three directions:</p>
+  <ul class="interests">
+    <li><b>LLMs and memory</b>: large-scale post-training of memory-native foundation models.</li>
+    <li><b>Generative models for medicine</b>: diffusion models for medical imaging and physics-informed inverse problems.</li>
+    <li><b>Scientific machine learning</b>: neural networks for multiscale dynamical systems.</li>
+  </ul>
+
+  <span id="news" class="anchor"></span>
+  <h2>News</h2>
+  <ul class="news">
+    <li><em>2026.12</em> Our paper on <a href="https://arxiv.org/abs/2512.05685">output scaling layers</a> is accepted by <i>Communications in Computational Physics</i>.</li>
+    <li><em>2026.11</em> The 554B <a href="https://huggingface.co/MemTensor/MemT-1.0-Pro">MemT-1.0-Pro</a> built on NVIDIA Nemotron 3 Ultra is open-sourced.</li>
+    <li><em>2026.10</em> MemTensor and NVIDIA jointly release the <a href="https://arxiv.org/abs/2610.26825">MemT-1.0 technical report</a> and the <a href="https://huggingface.co/MemTensor/MemT-1.0-Nano">Nano</a> and <a href="https://huggingface.co/MemTensor/MemT-1.0-Flash">Flash</a> models.</li>
+    <li><em>2025.10</em> Our solution ranks 🥇 <span class="award">1st</span> in the BraTS 2025 Pediatric Brain Tumor Segmentation Challenge.</li>
+    <li><em>2025.09</em> Honored to receive the <span class="award">National Scholarship</span> (top 2%, &yen;30,000).</li>
+  </ul>
+
+  <span id="publications" class="anchor"></span>
+  <h2>Publications</h2>
+  <p class="note">&sup1; Equal contribution. &nbsp;* Corresponding author.</p>
+  <ul class="pub">
+
+    <li>
+      <a class="title" href="https://arxiv.org/abs/2610.26825">MemT-1.0: Towards Memory-Native Evolution</a><br />
+      <span class="authors">MemTensor Team. <b class="me">Core contributor.</b></span><br />
+      <i>arXiv:2610.26825, 2026.</i><br />
+      <span class="links">[<a href="https://arxiv.org/abs/2610.26825">tech report</a>] [<a href="https://github.com/MemTensor/MemT-1.0">code</a>] [<a href="https://huggingface.co/collections/MemTensor/memt-1">models</a>] [<a href="https://memt.memtensor.cn/">project</a>]</span>
+    </li>
+
+    <li>
+      <span class="title">Uncertainty-Aware Diffusion Posterior Sampling for Personalized Glioma Growth Model Inversion</span><br />
+      <span class="authors"><b class="me">Yuxiao Yi</b>, Jiabing Liu, Mingyuan Pan, Yangdongru Hong, Kun Song, Songyi Su*, Xiaowen Wang*, Tianming Qiu*, Zhi-Qin John Xu*.</span><br />
+      <i>Submitted, 2026.</i>
+    </li>
+
+    <li>
+      <a class="title journal" href="https://arxiv.org/abs/2512.05685">An output scaling layer boosts deep neural networks for multiscale ODE systems</a><br />
+      <span class="authors"><b class="me">Yuxiao Yi</b>, Weizong Wang, Tianhan Zhang*, Zhi-Qin John Xu*.</span><br />
+      <i>Communications in Computational Physics, accepted, 2026.</i><br />
+      <span class="links">[<a href="https://arxiv.org/abs/2512.05685">arXiv</a>] [<a href="https://github.com/Seauagain/GBCT">code</a>]</span>
+    </li>
+
+    <li>
+      <a class="title" href="https://link.springer.com/chapter/10.1007/978-3-032-16365-3_40">Frequency-Aware Ensemble Learning for BraTS 2025 Pediatric Brain Tumor Segmentation</a><br />
+      <span class="authors"><b class="me">Yuxiao Yi</b>, Qingyao Zhuang, Zhi-Qin John Xu*, Xiaowen Wang*, Yan Ren*, Tianming Qiu*.</span><br />
+      <i>MICCAI 2025 Workshop, LNCS 16376: 445&ndash;455, 2026.</i> BraTS 2025 Pediatric Challenge, Rank 1st.<br />
+      <span class="links">[<a href="https://link.springer.com/chapter/10.1007/978-3-032-16365-3_40">paper</a>] [<a href="https://arxiv.org/abs/2509.19353">arXiv</a>] [<a href="https://github.com/Seauagain/BraTS2025-PEDS">code</a>]</span>
+    </li>
+
+    <li>
+      <a class="title journal" href="https://doi.org/10.3847/1538-4357/adf331">Deep Neural Networks for Modeling Astrophysical Nuclear Reacting Flows</a><br />
+      <span class="authors">Xiaoyu Zhang, <b class="me">Yuxiao Yi*</b>, Lile Wang*, Zhi-Qin John Xu, Tianhan Zhang, Yao Zhou*.</span><br />
+      <i>The Astrophysical Journal, 990: 105, 2025.</i><br />
+      <span class="links">[<a href="https://doi.org/10.3847/1538-4357/adf331">paper</a>] [<a href="https://arxiv.org/abs/2504.14180">arXiv</a>]</span>
+    </li>
+
+    <li>
+      <a class="title journal" href="https://doi.org/10.1016/j.combustflame.2025.114105">Enforcing physical conservation in neural network surrogate models for complex chemical kinetics</a><br />
+      <span class="authors">Tinghao Wang&sup1;, <b class="me">Yuxiao Yi&sup1;</b>, Junjie Yao, Zhi-Qin John Xu*, Tianhan Zhang*, Zheng Chen.</span><br />
+      <i>Combustion and Flame, 275: 114105, 2025.</i><br />
+      <span class="links">[<a href="https://doi.org/10.1016/j.combustflame.2025.114105">paper</a>]</span>
+    </li>
+
+    <li>
+      <a class="title journal" href="https://doi.org/10.1016/j.cpc.2025.109802">Solving multiscale dynamical systems by deep learning</a><br />
+      <span class="authors">Junjie Yao&sup1;, <b class="me">Yuxiao Yi&sup1;</b>, Liangkai Hang, Weinan E, Weizong Wang, Yaoyu Zhang*, Tianhan Zhang*, Zhi-Qin John Xu*.</span><br />
+      <i>Computer Physics Communications, 316: 109802, 2025.</i><br />
+      <span class="links">[<a href="https://doi.org/10.1016/j.cpc.2025.109802">paper</a>] [<a href="https://arxiv.org/abs/2401.01220">arXiv</a>] [<a href="https://github.com/Seauagain/DeePODE">code</a>]</span>
+    </li>
+
+    <li>
+      <a class="title journal" href="https://doi.org/10.1016/j.combustflame.2022.112319">A multi-scale sampling method for accurate and robust deep neural network to predict combustion chemical kinetics</a><br />
+      <span class="authors">Tianhan Zhang*, <b class="me">Yuxiao Yi</b>, Yifan Xu, Zhi X. Chen, Yaoyu Zhang, Weinan E, Zhi-Qin John Xu*.</span><br />
+      <i>Combustion and Flame, 245: 112319, 2022.</i><br />
+      <span class="links">[<a href="https://doi.org/10.1016/j.combustflame.2022.112319">paper</a>] [<a href="https://arxiv.org/abs/2201.03549">arXiv</a>]</span>
+    </li>
+
+  </ul>
+
+  <span id="experience" class="anchor"></span>
+  <h2>Experience</h2>
+  <ul class="exp">
+    <li>
+      <div class="logo"><img src="images/logos/nvidia.svg" alt="NVIDIA" /></div>
+      <div class="body">
+        <div class="head"><span><b>NVIDIA</b>, Solutions Architect Intern</span><span class="date">2026.07 &ndash; present</span></div>
+        <div class="desc">LLM post-training and memory foundation models; contributor to <a href="https://github.com/NVIDIA/Megatron-LM">Megatron-LM</a>.</div>
+      </div>
+    </li>
+    <li>
+      <div class="logo"><img src="images/logos/dp.png" alt="DP Technology" /></div>
+      <div class="body">
+        <div class="head"><span><b>DP Technology</b>, Research Intern (Talent Program)</span><span class="date">2026.05 &ndash; 2026.07</span></div>
+        <div class="desc">Agentic reinforcement learning for scientific reasoning.</div>
+      </div>
+    </li>
+    <li>
+      <div class="logo"><img class="crop-top dark" src="images/logos/aisi.png" alt="AI for Science Institute, Beijing" /></div>
+      <div class="body">
+        <div class="head"><span><b>AI for Science Institute, Beijing</b>, Deep Learning Algorithm Engineering Intern</span><span class="date">2021.10 &ndash; 2022.08</span></div>
+        <div class="desc">Deep learning surrogates for chemical kinetics; contributor to <a href="https://github.com/deepmodeling/deepflame-dev">DeepFlame</a> v0.1.0.</div>
+      </div>
+    </li>
+  </ul>
+
+  <span id="honors" class="anchor"></span>
+  <h2>Honors and Awards</h2>
+  <ul class="plain">
+    <li><em>2025</em> <span class="award">National Scholarship (top 2%)</span>, Ministry of Education of China.</li>
+    <li><em>2025</em> BraTS 2025 Pediatric Brain Tumor Segmentation Challenge, <span class="award">Rank 1st</span>.</li>
+    <li><em>2025</em> Outstanding Teaching Assistant, Shanghai Jiao Tong University.</li>
+    <li><em>2025</em> First-Class Graduate Academic Scholarship (2021, 2022, 2024, 2025), Shanghai Jiao Tong University.</li>
+    <li><em>2020</em> Outstanding Bachelor&rsquo;s Thesis, School of Mathematical Sciences, Shanghai Jiao Tong University.</li>
+    <li><em>2018</em> Class A Excellence Scholarship, Shanghai Jiao Tong University.</li>
+  </ul>
+
+  <span id="education" class="anchor"></span>
+  <h2>Education</h2>
+  <ul class="exp edu">
+    <li>
+      <div class="logo"><img src="images/logos/sjtu.png" alt="Shanghai Jiao Tong University" /></div>
+      <div class="body">
+        <div class="head"><span><b>Ph.D.</b> in Applied Mathematics, Shanghai Jiao Tong University</span><span class="date">2024.09 &ndash; present</span></div>
+        <div class="desc">Advisor: Prof. Zhi-Qin John Xu</div>
+      </div>
+    </li>
+    <li>
+      <div class="logo"><img src="images/logos/sjtu.png" alt="Shanghai Jiao Tong University" /></div>
+      <div class="body">
+        <div class="head"><span><b>M.S.</b> in Applied Mathematics, Shanghai Jiao Tong University</span><span class="date">2020.09 &ndash; 2023.03</span></div>
+        <div class="desc">Advisor: Prof. Zhi-Qin John Xu</div>
+      </div>
+    </li>
+    <li>
+      <div class="logo"><img src="images/logos/sjtu.png" alt="Shanghai Jiao Tong University" /></div>
+      <div class="body">
+        <div class="head"><span><b>B.S.</b> in Mathematics and Applied Mathematics, Shanghai Jiao Tong University</span><span class="date">2015.09 &ndash; 2020.06</span></div>
+        <div class="desc">Advisor: Prof. Zhenli Xu</div>
+      </div>
+    </li>
+  </ul>
+
+  <!-- Visitor map (ClustrMaps). Register the deployed URL at https://clustrmaps.com,
+       copy the token from the "Map widget" code, replace YOUR_TOKEN, then uncomment. -->
+  <div class="visitor-map">
+    <!--
+    <script type="text/javascript" id="clstr_globe" src="//clustrmaps.com/globe.js?d=YOUR_TOKEN"></script>
+    -->
+  </div>
+
+  <footer>&copy; 2026 Yuxiao Yi. Last updated December 2026.</footer>
+</main>
+
+</body>
+</html>
